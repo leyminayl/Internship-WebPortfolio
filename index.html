@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lei Min Aile Acera | DigiPlus Foundation Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="apple-touch-icon" href="assets/images/logo.png">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- AOS (Animate On Scroll) CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="100" tabindex="0">
+
+  <div class="brand-color-bar"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+        <img src="assets/images/logo.png" alt="Logo" class="navbar-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+        <i class="bi bi-code-slash" style="color: #38b6ff; display: none;"></i>
+        <span>Lei Min Aile Acera</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="#internships">Internships</a></li>
+          <li class="nav-item"><a class="nav-link" href="#journey">Journey Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reflection">Reflection</a></li>
+          <li class="nav-item mt-2 mt-lg-0 ms-lg-2">
+            <button id="themeToggle" class="theme-toggle-btn" type="button">
+              <i id="themeIcon" class="bi bi-sun-fill"></i>
+              <span id="themeLabel">Light Mode</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <header class="hero-section text-center">
+      <div class="container" data-aos="fade-up">
+        <span class="badge px-3 py-2 rounded-pill mb-3" style="background: rgba(56, 182, 255, 0.16); color: #38b6ff; border: 1px solid #38b6ff;">
+          Form 2.11 • Internship Documentation Portfolio
+        </span>
+        <h1 class="display-4 fw-bold mb-2">My Internship Journey</h1>
+        <p class="fw-semibold mb-3" style="color: #7dd3fc; letter-spacing: 1px;">MULTIPLY THE GOOD • TECH & COMMUNITY IMPACT</p>
+        <p class="lead opacity-75 mx-auto mb-4" style="max-width: 680px;">
+          A documentation of my web development deliverables, project coordination work, and technical growth across my internship placements.
+        </p>
+        <a href="#internships" class="btn btn-neon-dp btn-lg rounded-pill px-4">
+          Explore My Work <i class="bi bi-arrow-down-short"></i>
+        </a>
+      </div>
+    </header>
+
+    <!-- ================= 1. INTERNSHIPS SECTION ================= -->
+    <section id="internships" class="pt-5 pb-3 section-offset">
+      <div class="container">
+        <div class="text-center mb-4" data-aos="fade-up">
+          <h2 class="fw-bold">Select Internship Experience</h2>
+          <p class="text-muted-theme">Click a tab below to view placement details, projects, and skills acquired.</p>
+        </div>
+
+        <!-- Navigation Pills -->
+        <ul class="nav nav-pills justify-content-center internship-switcher mb-5" id="internshipTab" role="tablist" data-aos="zoom-in">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="intern1-tab" data-bs-toggle="pill" data-bs-target="#intern1" type="button" role="tab">
+              <i class="bi bi-1-circle-fill me-2"></i>Internship 1
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="intern2-tab" data-bs-toggle="pill" data-bs-target="#intern2" type="button" role="tab">
+              <i class="bi bi-2-circle-fill me-2"></i>Internship 2
+            </button>
+          </li>
+        </ul>
+
+        <!-- Tab Contents -->
+        <div class="tab-content" id="internshipTabContent">
+
+          <!-- ================= INTERNSHIP 1 CONTENT (DigiPlus Foundation) ================= -->
+          <div class="tab-pane fade show active" id="intern1" role="tabpanel">
+            <div class="card surface-card rounded-4 p-4 mb-5" data-aos="fade-up">
+              <div class="row align-items-center">
+                <div class="col-md-8">
+                  <span class="badge tech-tag mb-2">Completed Placement</span>
+                  <h3 class="fw-bold mb-1">DigiPlus Foundation</h3>
+                  <p class="text-dp-blue fw-semibold mb-2">Web Development & Project Coordination Intern • TechEd & Comms</p>
+                  <p class="text-muted-theme mb-0">
+                    Contributed to the DigiPlus Foundation website revamp using WordPress (Oxygen Builder & Elementor), optimized the interactive PH Impact Map, coordinated the BP App Charity Page initiative, and supported scholarship and community relief operations.
+                  </p>
+                </div>
+                <div class="col-md-4 text-md-end mt-3 mt-md-0 border-start ps-md-4" style="border-color: var(--border-color) !important;">
+                  <p class="mb-1 text-muted-theme small">SCHEDULE & RENDERED</p>
+                  <h4 class="fw-bold">Aug – Nov 2026</h4>
+                  <p class="mb-0 text-muted-theme small"><i class="bi bi-laptop text-dp-blue me-1"></i>Hybrid (On-site, WFH & Field Ops)</p>
+                </div>
+              </div>
+            </div>
+
+            <h4 class="fw-bold mb-4"><i class="bi bi-folder-check text-dp-blue me-2"></i>Accomplished Works (DigiPlus Foundation)</h4>
+            <div class="row g-4 mb-5">
+
+              <!-- PROJECT 1 -->
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="dp-project-card">
+                  <img src="img/digiplusfoundation.org_futuresmart-scholarship_.png" class="dp-project-banner" alt="FutureSmart Scholarship Form">
+                  <div class="dp-project-body">
+                    <h4>FutureSmart Scholarship Form</h4>
+                    <h6 class="text-muted-theme mb-3">September 2026 - September 2026</h6>
+                    <div class="dp-skill-tags">
+                      <span>WordPress</span>
+                      <span>Front-End Development</span>
+                      <span>Responsive Web Design</span>
+                      <span>Oxygen Builder</span>
+                      <span>Web Analytics</span>
+                      <span>Forminator</span>
+                      <span>Data Cleaning & Excel Pivot Tables</span>
+                    </div>
+                    <p class="dp-project-desc">
+                      • Designed and built responsive front-end layouts for the scholarship landing page and application portal using Oxygen Builder.<br>
+                      • Integrated Forminator for multi-step application forms and customized Easy Accordion for clean FAQ and eligibility guidelines.<br>
+                      • Integrated front-end form interfaces with backend data workflows in coordination with the IT team and supervisor.
+                    </p>
+                    <div class="dp-project-footer">
+                      <a href="https://digiplusfoundation.org/futuresmart-scholarship/" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View Live Project <i class="bi bi-box-arrow-up-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PROJECT 2 -->
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="dp-project-card">
+                  <img src="img/digiplusfoundation.org_impact-ph-map_.png" class="dp-project-banner" alt="Impact PH Map">
+                  <div class="dp-project-body">
+                    <h4>Impact PH Map</h4>
+                    <h6 class="text-muted-theme mb-3">September 2026 - October 2026</h6>
+                    <div class="dp-skill-tags">
+                      <span>WordPress</span>
+                      <span>Front-End Development</span>
+                      <span>Cross-functional Collaborations</span>
+                      <span>PHP</span>
+                      <span>Leaflet.js</span>
+                      <span>CSV Integration</span>
+                      <span>JavaScript</span>
+                      <span>CSS</span>
+                      <span>HTML</span>
+                    </div>
+                    <p class="dp-project-desc">
+                      • Built an interactive map using Leaflet.js and JavaScript to visualize 45+ community programs across the Philippines.<br>
+                      • Developed a custom WordPress shortcode (PHP) with a CSV-driven data pipeline for easy spreadsheet updates by non-technical staff.<br>
+                      • Implemented multi-category filtering, custom branded markers, auto-geocoding via Nominatim API, and mobile-responsive layouts.
+                    </p>
+                    <div class="dp-project-footer">
+                      <a href="https://digiplusfoundation.org/impact-ph-map/" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View Live Project <i class="bi bi-box-arrow-up-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PROJECT 3 -->
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="dp-project-card">
+                  <img src="img/digiplusfoundation.org_alagangplus_.png" class="dp-project-banner" alt="AlagangPlus">
+                  <div class="dp-project-body">
+                    <h4>AlagangPlus – Medical Assistance Portal</h4>
+                    <h6 class="text-muted-theme mb-3">October 2026 - October 2026</h6>
+                    <div class="dp-skill-tags">
+                      <span>WordPress</span>
+                      <span>Front-End Development</span>
+                      <span>Responsive Web Design</span>
+                      <span>Cross-functional Collaborations</span>
+                      <span>Oxygen Builder</span>
+                      <span>Web Analytics</span>
+                      <span>Forminator</span>
+                      <span>Communication</span>
+                    </div>
+                    <p class="dp-project-desc">
+                      • Developed responsive front-end layouts for the medical assistance portal using Oxygen Builder, ensuring accessible navigation for applicants.<br>
+                      • Configured multi-step application forms via Forminator and structured medical requirements and FAQs using Easy Accordion.<br>
+                      • Collaborated with the Healthcare Team, Communications Team, and supervisor to align medical guidelines, public messaging, and form workflows before launch.
+                    </p>
+                    <div class="dp-project-footer">
+                      <a href="https://digiplusfoundation.org/alagangplus/" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View Live Project <i class="bi bi-box-arrow-up-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PROJECT 4 -->
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="dp-project-card">
+                  <img src="img/digiplusfoundation.org_wishplus-submit_.png" class="dp-project-banner" alt="WishPlus">
+                  <div class="dp-project-body">
+                    <h4>WishPlus: Sagot Ko Na! – Wish Submission Page</h4>
+                    <h6 class="text-muted-theme mb-3">October 2026 - October 2026</h6>
+                    <div class="dp-skill-tags">
+                      <span>WordPress</span>
+                      <span>Front-End Development</span>
+                      <span>Responsive Web Design</span>
+                      <span>Cross-functional Collaborations</span>
+                      <span>Oxygen Builder</span>
+                      <span>Web Analytics</span>
+                      <span>Communication</span>
+                    </div>
+                    <p class="dp-project-desc">
+                      • Built a dedicated wish-entry page for WishPlus: Sagot Ko Na! using Oxygen Builder, separating the beneficiary submission flow from the main Inclusive Empowerment page.<br>
+                      • Structured a streamlined user journey (Home Page → WishPlus → Wish Entry) featuring interactive category selection cards for Education Wish and Healthcare Wish.<br>
+                      • Collaborated with the Communications Team and supervisor to align program messaging, branding assets, and accessible navigation prior to launch.
+                    </p>
+                    <div class="dp-project-footer">
+                      <a href="https://digiplusfoundation.org/wishplus-submit/" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View Live Project <i class="bi bi-box-arrow-up-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PROJECT 5 -->
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="dp-project-card">
+                  <img src="img/digiplusfoundation.org_inclusive-empowerment_.png" class="dp-project-banner" alt="Inclusive Empowerment">
+                  <div class="dp-project-body">
+                    <h4>Inclusive Empowerment Page (Revamped)</h4>
+                    <h6 class="text-muted-theme mb-3">October 2026 - October 2026</h6>
+                    <div class="dp-skill-tags">
+                      <span>WordPress</span>
+                      <span>Front-End Development</span>
+                      <span>Responsive Web Design</span>
+                      <span>Cross-functional Collaborations</span>
+                      <span>Oxygen Builder</span>
+                      <span>Communication</span>
+                    </div>
+                    <p class="dp-project-desc">
+                      • Revamped the Inclusive Empowerment page using Oxygen Builder, implementing a structured two-column layout pairing program branding and descriptions with horizontal image carousels.<br>
+                      • Updated front-end sections and visual assets for DigiPlus Foundation’s core initiatives—WishPlus, The Good Zone, and Champion’s Hope.<br>
+                      • Coordinated with the Communications Team and Tech Education Team to gather, format, and publish approved program copy and featured photos.
+                    </p>
+                    <div class="dp-project-footer">
+                      <a href="https://digiplusfoundation.org/inclusive-empowerment/" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View Live Project <i class="bi bi-box-arrow-up-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PROJECT 6 -->
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="dp-project-card">
+                  <img src="img/digiplusfoundation.org_news-updates_.png" class="dp-project-banner" alt="News and Updates">
+                  <div class="dp-project-body">
+                    <h4>DigiPlus Foundation News & Updates</h4>
+                    <h6 class="text-muted-theme mb-3">October 2026 - October 2026</h6>
+                    <div class="dp-skill-tags">
+                      <span>WordPress</span>
+                      <span>Front-End Development</span>
+                      <span>Web Content Publishing & Management</span>
+                      <span>Cross-functional Collaborations</span>
+                      <span>Content Management Systems (CMS)</span>
+                      <span>Communication</span>
+                    </div>
+                    <p class="dp-project-desc">
+                      • Managed ongoing article publishing and content updates for the DigiPlus Foundation News & Updates section using WordPress CMS.<br>
+                      • Formatted blog layouts, featured images, and metadata to ensure visual consistency, readability, and mobile responsiveness across published stories.<br>
+                      • Collaborated closely with the Communications Team to review, schedule, and deploy approved press releases and CSR feature articles.
+                    </p>
+                    <div class="dp-project-footer d-flex flex-wrap gap-3">
+                      <a href="https://digiplusfoundation.org/2026/08/30/futuresmart-scholars-multiplying-the-good-through-service/" target="_blank" rel="noopener noreferrer" class="project-link">
+                        Article #1 <i class="bi bi-box-arrow-up-right"></i>
+                      </a>
+                      <a href="https://digiplusfoundation.org/2026/09/03/digiplus-foundation-reaches-over-25000-filipinos-in-major-mindanao-earthquake-response/" target="_blank" rel="noopener noreferrer" class="project-link">
+                        Article #2 <i class="bi bi-box-arrow-up-right"></i>
+                      </a>
+                      <a href="https://digiplusfoundation.org/2026/09/11/digiplus-foundation-boosts-dswd-relief-efforts-with-200-sacks-of-rice-donation/" target="_blank" rel="noopener noreferrer" class="project-link">
+                        Article #3 <i class="bi bi-box-arrow-up-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PROJECT 7 (6-Photo Documentation Gallery) -->
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="dp-project-card">
+                  <img src="img/projects_banner/Charity Page Screenshots/BingoPlus App Charity Page – All Projects Cover.png" class="dp-project-banner" alt="Charity Page">
+                  <div class="dp-project-body">
+                    <h4>BingoPlus App Charity Page – Project Coordination, Impact Auditing & Release Tracking</h4>
+                    <h6 class="text-muted-theme mb-3">August 2026 – Present</h6>
+                    <div class="dp-skill-tags">
+                      <span>Project Coordination</span>
+                      <span>Quality Assurance</span>
+                      <span>Data Auditing</span>
+                      <span>Cross-functional Collaborations</span>
+                      <span>Communication</span>
+                    </div>
+                    <ul class="dp-project-desc ps-3">
+                      <li>Managed and updated a centralized tracking system in Lark to reconcile real-time field operations (Education, Disaster, Food, Medical, and Classroom initiatives) against live in-app statuses (Preparation, Ongoing, In Progress, Completed).</li>
+                      <li>Coordinated across program teams (TechEd, Healthcare, and Resilient), Brand & Communications, and the BingoPlus Product and Back-End teams to gather visual assets, resolve status discrepancies, and deploy timely project updates to the live Charity Page module.</li>
+                      <li>Audited in-app Impact Points, program dates, and progress indicators across CSR initiatives, consolidating findings into status reports presented directly to the Brands and Communications Manager and Executive Director.</li>
+                    </ul>
+                    <div class="dp-project-footer">
+                      <button type="button" class="project-link gallery-btn" onclick="openGalleryModal()">
+                        View Documentation (6 Photos) <i class="bi bi-images"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Skills Learned -->
+            <div class="surface-card p-4 rounded-4">
+              <h5 class="fw-bold mb-3 skills-heading"><i class="bi bi-lightning-charge-fill text-dp-blue me-2"></i>Skills Developed in <span class="text-nowrap">Internship 1</span></h5>
+              <div>
+                <span class="skill-badge">WordPress CMS & Oxygen Builder</span>
+                <span class="skill-badge">Front-End Web Development (HTML, CSS, JS)</span>
+                <span class="skill-badge">PHP & Shortcode Development</span>
+                <span class="skill-badge">Responsive Web Design</span>
+                <span class="skill-badge">Leaflet.js & CSV Integration</span>
+                <span class="skill-badge">Web Content Publishing & Management</span>
+                <span class="skill-badge">Web Analytics</span>
+                <span class="skill-badge">Project Coordination</span>
+                <span class="skill-badge">Cross-Team Communication</span>
+                <span class="skill-badge">Data Auditing & Quality Assurance</span>
+                <span class="skill-badge">Data Cleaning & Excel Pivot Tables</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= INTERNSHIP 2 CONTENT (COMING SOON COUNTDOWN) ================= -->
+          <div class="tab-pane fade" id="intern2" role="tabpanel">
+            <div class="card surface-card rounded-4 p-4 p-md-5 text-center position-relative overflow-hidden">
+              <div class="mx-auto" style="max-width: 650px;">
+                <span class="badge tech-tag px-3 py-2 rounded-pill mb-3">
+                  <i class="bi bi-hourglass-split me-1"></i> Upcoming Placement • Jan – Apr 2027
+                </span>
+
+                <h2 class="fw-bold mb-2">Internship 2: Next Chapter Loading...</h2>
+                <p class="text-muted-theme mb-4">
+                  My second internship runs from <strong>January to April 2027</strong>. Full project documentation and deliverables will be unveiled upon completion!
+                </p>
+
+                <!-- Live Countdown Timer -->
+                <div id="intern2Countdown" class="row g-2 g-sm-3 justify-content-center mb-4">
+                  <div class="col-3 col-sm-2">
+                    <div class="countdown-box">
+                      <span id="cd-days" class="countdown-num">00</span>
+                      <span class="countdown-label">Days</span>
+                    </div>
+                  </div>
+                  <div class="col-3 col-sm-2">
+                    <div class="countdown-box">
+                      <span id="cd-hours" class="countdown-num">00</span>
+                      <span class="countdown-label">Hours</span>
+                    </div>
+                  </div>
+                  <div class="col-3 col-sm-2">
+                    <div class="countdown-box">
+                      <span id="cd-mins" class="countdown-num">00</span>
+                      <span class="countdown-label">Mins</span>
+                    </div>
+                  </div>
+                  <div class="col-3 col-sm-2">
+                    <div class="countdown-box">
+                      <span id="cd-secs" class="countdown-num">00</span>
+                      <span class="countdown-label">Secs</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Teaser Status Pills -->
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                  <span class="skill-badge"><i class="bi bi-calendar-event me-1"></i> Duration: Jan – Apr 2027</span>
+                  <span class="skill-badge"><i class="bi bi-clock-history me-1"></i> Portfolio Drop: April 2027</span>
+                  <span class="skill-badge"><i class="bi bi-lock-fill me-1"></i> Deliverables Locked Until Launch</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. JOURNEY GALLERY SECTION ================= -->
+    <section id="journey" class="pt-4 pb-5 section-offset border-top" style="border-color: var(--border-color) !important;">
+      <div class="container" style="max-width: 920px;">
+
+        <!-- INTERNSHIP 1 JOURNEY CONTENT (Visible by default) -->
+        <div id="journey-intern1">
+          <div class="text-center mb-4">
+            <h2 class="fw-bold mb-2">Internship Journey Snapshots</h2>
+            <p class="text-muted-theme mb-0">
+              Click any item below to view the photo and details from my internship experience.
+            </p>
+          </div>
+
+          <div class="journey-category-card accent-blue">
+            <div class="d-flex justify-content-between align-items-center flex-wrap mb-3">
+              <h4 class="fw-bold mb-0">INTERNSHIP 1 JOURNEY CONTENT</h4>
+              <span class="text-dp-blue fw-semibold small text-uppercase">DIGIPLUS FOUNDATION | 2026</span>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <button class="photo-pill-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#photoViewerModal"
+                data-title="Workspaces: Office & WFH/Remote Setup"
+                data-caption="My hybrid work setups—from building FutureSmart web pages at the office to remote coding sprints at home and coffee shops."
+                data-img="img/Internship Journey/Workspaces.png">
+                Workspaces: Office & WFH/Remote Setup <i class="bi bi-zoom-in"></i>
+              </button>
+
+              <button class="photo-pill-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#photoViewerModal"
+                data-title="Team Alignment Meetings"
+                data-caption="Weekly syncs, website updates, and team reports with the TechEd, Healthcare, Resilient, WishPlus, and Comms teams."
+                data-img="img/Internship Journey/Alignment Meetings.png">
+                Team Alignment Meetings <i class="bi bi-zoom-in"></i>
+              </button>
+
+              <button class="photo-pill-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#photoViewerModal"
+                data-title="Team Bonding & Celebrations"
+                data-caption="Memorable moments with the DigiPlus Foundation family, from team lunches and celebrations."
+                data-img="img/Internship Journey/Memories & Team Bonding.png">
+                Team Bonding & Celebrations <i class="bi bi-zoom-in"></i>
+              </button>
+
+              <button class="photo-pill-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#photoViewerModal"
+                data-title="Life at the Workplace"
+                data-caption="Random workplace activities, event setups, media shoots, and everyday laughs with teammates and mentors."
+                data-img="img/Internship Journey/Life at the Workplace.png">
+                Life at the Workplace <i class="bi bi-zoom-in"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- INTERNSHIP 2 LOCKED JOURNEY PLACEHOLDER (Hidden by default) -->
+        <div id="journey-intern2" class="d-none">
+          <div class="card surface-card locked-section-card rounded-4 p-4 p-md-5 text-center">
+            <div class="locked-icon-circle mx-auto mb-3">
+              <i class="bi bi-images"></i>
+            </div>
+            <span class="badge tech-tag px-3 py-2 rounded-pill mb-2">Not Yet Released • Ongoing</span>
+            <h4 class="fw-bold mb-2">Internship 2 Journey Gallery</h4>
+            <p class="text-muted-theme mx-auto mb-0" style="max-width: 520px;">
+              Snapshots from meetings, remote sessions, and office setups for Internship 2 are not yet available. Check back once the placement concludes!
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= 3. REFLECTION SECTION ================= -->
+    <section id="reflection" class="py-5 section-offset border-top" style="border-color: var(--border-color) !important;">
+      <div class="container" style="max-width: 960px;">
+
+        <!-- INTERNSHIP 1 REFLECTION CONTENT (Visible by default) -->
+        <div id="reflection-intern1" class="row g-4">
+          <div class="col-md-6">
+            <div class="card surface-card reflection-challenge rounded-4 p-4 h-100">
+              <h4 class="fw-bold mb-3" style="color: #ff5c58;">
+                <i class="bi bi-exclamation-triangle-fill me-2"></i>Challenges Encountered
+              </h4>
+              <p class="text-muted-theme mb-0">
+                Transitioning between WordPress page builders (Elementor and Oxygen Builder), fixing cross-device responsive layout issues on banners and footers, and debugging multi-category filters and syntax errors on the Leaflet-based PH Impact Map were key technical hurdles. Additionally, balancing web development tasks with project coordination—such as reconciling daily BP App status trackers across multiple teams—required strong organization. I overcame these by systematically cleaning data sources, testing across breakpoints, and maintaining clear alignment with the Comms, TechEd, and IT teams.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card surface-card reflection-takeaway rounded-4 p-4 h-100">
+              <h4 class="fw-bold mb-3" style="color: #4ade80;">
+                <i class="bi bi-award-fill me-2"></i>Key Takeaways
+              </h4>
+              <p class="text-muted-theme mb-0">
+                Effective web development goes beyond building responsive interfaces; it requires understanding organizational goals, optimizing workflows to prevent site lag, and ensuring data accuracy behind the scenes. Working across web revamps, impact tracking, and community initiatives taught me how to communicate with stakeholders, adapt to shifting project priorities, and turn complex program requirements into user-friendly digital solutions.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- INTERNSHIP 2 LOCKED REFLECTION PLACEHOLDER (Hidden by default) -->
+        <div id="reflection-intern2" class="d-none">
+          <div class="card surface-card locked-section-card rounded-4 p-4 p-md-5 text-center">
+            <div class="locked-icon-circle mx-auto mb-3">
+              <i class="bi bi-lock-fill"></i>
+            </div>
+            <span class="badge tech-tag px-3 py-2 rounded-pill mb-2">Not Yet Released • Ongoing</span>
+            <h4 class="fw-bold mb-2">Internship 2 Reflection & Takeaways</h4>
+            <p class="text-muted-theme mx-auto mb-0" style="max-width: 520px;">
+              Challenges encountered and key learnings for Internship 2 are still in progress and will be published upon completion of the placement.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="custom-navbar text-white text-center py-4 mt-4">
+    <div class="container">
+      <p class="mb-1 fw-semibold">Lei Min Aile A. Acera • BS Information Technology - Web Development</p>
+      <p class="small text-secondary mb-0">Submitted in fulfillment of Internship Form 2.11 Portfolio Requirement</p>
+    </div>
+  </footer>
+  <div class="brand-color-bar"></div>
+
+  <!-- Reusable Bootstrap Modal for Viewing Journey Pictures -->
+  <div class="modal fade" id="photoViewerModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-surface rounded-4 overflow-hidden">
+        <div class="modal-header border-0" style="background: #070913; color: #ffffff;">
+          <h5 class="modal-title fw-bold" id="modalPhotoTitle">Photo Title</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0">
+          <div class="modal-photo-wrapper">
+            <img id="modalPhotoImg" src="" alt="Journey Snapshot">
+          </div>
+          <div class="p-3 p-md-4 text-start border-top" style="border-color: var(--border-color) !important;">
+            <p id="modalPhotoCaption" class="text-muted-theme mb-0"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for 6-Photo Project Documentation Gallery -->
+  <div id="certModal" class="custom-lightbox-modal" onclick="closeModal(event)">
+    <span class="close" onclick="closeModal(event)">&times;</span>
+    <div id="galleryCounter" class="gallery-counter">1 / 6</div>
+    
+    <button type="button" id="galleryPrev" class="gallery-nav prev" onclick="changeSlide(-1, event)">&#10094;</button>
+    <img class="lightbox-content" id="modalImg" alt="Project Documentation">
+    <button type="button" id="galleryNext" class="gallery-nav next" onclick="changeSlide(1, event)">&#10095;</button>
+    
+    <div id="caption" class="lightbox-caption"></div>
+  </div>
+
+  <!-- Notification Toast for Unreleased Sections -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1080;">
+    <div id="unreleasedToast" class="toast custom-dp-toast align-items-center border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body d-flex align-items-center gap-2">
+          <i class="bi bi-hourglass-split text-dp-blue fs-5"></i>
+          <span id="unreleasedToastMsg">This section for Internship 2 is not yet released / still ongoing.</span>
+        </div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

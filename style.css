@@ -1,0 +1,620 @@
+/* ================= DIGIPLUS BRAND + NEON LIGHT BLUE PALETTE ================= */
+:root {
+  /* DigiPlus Logo Colors */
+  --dp-light-blue: #38b6ff;      /* Primary Light Blue from logo */
+  --dp-neon-blue: #00d4ff;       /* Neon Light Blue highlight */
+  --dp-indigo: #330099;          /* Deep Indigo/Purple from logo */
+  --dp-violet: #3f00ff;          /* Electric Violet from logo */
+  --dp-green: #389e43;           /* Green from logo */
+  --dp-amber: #f39c12;           /* Amber/Orange from logo */
+  --dp-red: #e52521;             /* Red from logo */
+
+  /* Light Mode Surfaces */
+  --bg-body: #f4faff;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #e6f5ff;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --border-color: rgba(56, 182, 255, 0.35);
+
+  --primary-accent: #0099e6;
+  --neon-glow: 0 6px 20px rgba(56, 182, 255, 0.35);
+  --hero-bg: linear-gradient(135deg, #24007a 0%, #3f00ff 40%, #38b6ff 100%);
+  --badge-bg: rgba(56, 182, 255, 0.14);
+  --badge-text: #0277bd;
+}
+
+[data-theme="dark"] {
+  /* Dark Mode Surfaces (Deep Indigo-Slate + Glowing Neon Light Blue) */
+  --bg-body: #070913;
+  --bg-surface: #0e1326;
+  --bg-surface-alt: #131b36;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --border-color: rgba(56, 182, 255, 0.3);
+
+  --primary-accent: #38b6ff;
+  --neon-glow: 0 0 20px rgba(56, 182, 255, 0.45);
+  --hero-bg: radial-gradient(circle at top right, #2e008b 0%, #0b1938 50%, #070913 100%);
+  --badge-bg: rgba(56, 182, 255, 0.14);
+  --badge-text: #38b6ff;
+}
+
+/* ================= BASE & SURFACES ================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+main {
+  flex: 1;
+}
+
+.section-offset {
+  scroll-margin-top: 75px;
+}
+
+#internships {
+  padding-top: 3rem !important;
+  padding-bottom: 2.25rem !important;
+}
+
+#journey {
+  padding-top: 2.5rem !important;
+  padding-bottom: 3rem !important;
+}
+
+/* Ensure inactive tab panes never leave extra vertical space */
+.tab-content > .tab-pane:not(.active) {
+  display: none !important;
+}
+
+.text-muted-theme {
+  color: var(--text-muted) !important;
+}
+
+.text-dp-blue {
+  color: var(--primary-accent) !important;
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  transition: all 0.3s ease;
+}
+
+/* Subtle Multi-Color Top/Bottom Brand Bar */
+.brand-color-bar {
+  height: 4px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--dp-indigo) 0%,
+    var(--dp-violet) 25%,
+    var(--dp-light-blue) 50%,
+    var(--dp-green) 70%,
+    var(--dp-amber) 85%,
+    var(--dp-red) 100%
+  );
+}
+
+/* ================= NAVBAR ================= */
+.custom-navbar {
+  background-color: rgba(7, 9, 19, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(56, 182, 255, 0.25);
+}
+
+.navbar-logo {
+  height: 30px;
+  width: 30px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.navbar-nav .nav-link {
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--dp-light-blue) !important;
+  font-weight: 600;
+}
+
+.theme-toggle-btn {
+  background: rgba(56, 182, 255, 0.14);
+  border: 1px solid var(--dp-light-blue);
+  color: var(--dp-light-blue);
+  border-radius: 50px;
+  padding: 6px 15px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.25s ease;
+}
+
+.theme-toggle-btn:hover {
+  background: var(--dp-light-blue);
+  color: #070913;
+  box-shadow: 0 0 16px rgba(56, 182, 255, 0.65);
+}
+
+/* ================= HERO & BUTTONS ================= */
+.hero-section {
+  background: var(--hero-bg);
+  color: #ffffff;
+  padding: 95px 0 75px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.btn-neon-dp {
+  background-color: var(--dp-light-blue);
+  color: #070913;
+  font-weight: 700;
+  border: none;
+  box-shadow: var(--neon-glow);
+  transition: all 0.3s ease;
+}
+
+.btn-neon-dp:hover {
+  background-color: var(--dp-neon-blue);
+  color: #070913;
+  transform: translateY(-2px);
+  box-shadow: 0 0 26px rgba(0, 212, 255, 0.75);
+}
+
+.btn-outline-neon {
+  background-color: transparent;
+  color: var(--primary-accent);
+  border: 1px solid var(--dp-light-blue);
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-neon:hover {
+  background-color: var(--dp-light-blue);
+  color: #070913;
+  box-shadow: var(--neon-glow);
+}
+
+/* ================= INTERNSHIP SWITCHER PILLS ================= */
+.internship-switcher {
+  gap: 14px;
+}
+
+.internship-switcher .nav-link {
+  color: var(--text-muted);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 50px;
+  padding: 12px 30px;
+  font-weight: 600;
+  margin: 0;
+  transition: all 0.3s ease;
+}
+
+.internship-switcher .nav-link:hover {
+  border-color: var(--dp-light-blue);
+  color: var(--primary-accent);
+}
+
+.internship-switcher .nav-link.active {
+  background-color: var(--dp-light-blue);
+  color: #070913;
+  border-color: var(--dp-light-blue);
+  box-shadow: var(--neon-glow);
+  transform: translateY(-2px);
+}
+
+/* ================= INTERNSHIP 2 COUNTDOWN & LOCKED STATES ================= */
+.countdown-box {
+  background-color: var(--bg-body);
+  border: 1px solid var(--dp-light-blue);
+  border-radius: 14px;
+  padding: 14px 8px;
+  box-shadow: var(--neon-glow);
+  transition: transform 0.25s ease;
+}
+
+.countdown-box:hover {
+  transform: translateY(-3px);
+}
+
+.countdown-num {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--primary-accent);
+  line-height: 1.1;
+}
+
+.countdown-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.locked-section-card {
+  border: 1px dashed var(--dp-light-blue);
+  background: linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-body) 100%);
+}
+
+.locked-icon-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--badge-bg);
+  border: 1px solid var(--dp-light-blue);
+  color: var(--primary-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  box-shadow: var(--neon-glow);
+}
+
+.custom-dp-toast {
+  background-color: #0e1326;
+  color: #f8fafc;
+  border: 1px solid var(--dp-light-blue) !important;
+  border-radius: 12px;
+  box-shadow: var(--neon-glow);
+}
+
+/* ================= NEON PROJECT CARDS WITH IMAGE BANNER ================= */
+.dp-project-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dp-project-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--dp-light-blue);
+  box-shadow: var(--neon-glow);
+}
+
+.dp-project-banner {
+  width: 100%;
+  height: 195px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dp-project-body {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.dp-project-card h4 {
+  color: var(--primary-accent);
+  font-weight: 700;
+  font-size: 1.35rem;
+  line-height: 1.35;
+  margin-bottom: 0.3rem;
+}
+
+.dp-project-card h6 {
+  font-size: 0.88rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.dp-skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.25rem;
+}
+
+.dp-skill-tags span {
+  background-color: var(--badge-bg);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 5px 12px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.dp-skill-tags span:hover {
+  border-color: var(--dp-light-blue);
+  color: var(--primary-accent);
+}
+
+.dp-project-desc {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+
+.dp-project-footer {
+  margin-top: auto;
+}
+
+.project-link {
+  color: var(--primary-accent);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: all 0.25s ease;
+}
+
+.project-link:hover {
+  color: var(--dp-neon-blue);
+  text-shadow: 0 0 12px rgba(56, 182, 255, 0.55);
+  transform: translateX(4px);
+}
+
+.gallery-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.project-doc-status {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.tech-tag {
+  background-color: var(--badge-bg);
+  color: var(--badge-text);
+  border: 1px solid var(--border-color);
+  font-weight: 600;
+}
+
+/* ================= SKILL BADGES ================= */
+.skill-badge {
+  font-size: 0.9rem;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background-color: var(--badge-bg);
+  color: var(--badge-text);
+  border: 1px solid var(--border-color);
+  display: inline-block;
+  margin: 4px;
+  transition: all 0.25s ease;
+}
+
+.skill-badge:hover {
+  background-color: var(--dp-light-blue);
+  color: #070913;
+  box-shadow: var(--neon-glow);
+  transform: translateY(-2px);
+}
+
+/* ================= JOURNEY CATEGORY CARDS ================= */
+.journey-category-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-left: 5px solid var(--dp-light-blue);
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  transition: all 0.25s ease;
+}
+
+.journey-category-card.accent-blue { border-left-color: var(--dp-light-blue); }
+.journey-category-card.accent-amber { border-left-color: var(--dp-amber); }
+.journey-category-card.accent-green { border-left-color: var(--dp-green); }
+
+.journey-category-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--neon-glow);
+}
+
+.photo-pill-btn {
+  background-color: var(--bg-body);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.photo-pill-btn:hover {
+  background-color: var(--dp-light-blue);
+  border-color: var(--dp-light-blue);
+  color: #070913;
+  box-shadow: var(--neon-glow);
+  transform: translateY(-2px);
+}
+
+/* ================= REFLECTION ACCENTS ================= */
+.reflection-challenge { border-top: 4px solid var(--dp-red) !important; }
+.reflection-takeaway { border-top: 4px solid var(--dp-green) !important; }
+
+/* ================= MODALS & LIGHTBOX ================= */
+.modal-surface {
+  background-color: var(--bg-surface);
+  color: var(--text-main);
+  border: 1px solid var(--dp-light-blue);
+  box-shadow: var(--neon-glow);
+}
+
+.modal-photo-wrapper {
+  background-color: var(--bg-body);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+#modalPhotoImg {
+  max-width: 100%;
+  max-height: 72vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.custom-lightbox-modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background-color: rgba(7, 9, 19, 0.94);
+  backdrop-filter: blur(8px);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.lightbox-content {
+  max-width: 85vw;
+  max-height: 75vh;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 1px solid var(--dp-light-blue);
+  box-shadow: var(--neon-glow);
+}
+
+.lightbox-caption {
+  margin-top: 15px;
+  color: #f8fafc;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.gallery-counter {
+  position: absolute;
+  top: 22px;
+  left: 30px;
+  color: var(--dp-light-blue);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.custom-lightbox-modal .close {
+  position: absolute;
+  top: 15px;
+  right: 30px;
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1;
+  transition: color 0.2s ease;
+}
+
+.custom-lightbox-modal .close:hover {
+  color: var(--dp-light-blue);
+}
+
+.gallery-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(56, 182, 255, 0.16);
+  border: 1px solid var(--dp-light-blue);
+  color: #ffffff;
+  font-size: 22px;
+  padding: 12px 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.gallery-nav:hover {
+  background: var(--dp-light-blue);
+  color: #070913;
+  box-shadow: var(--neon-glow);
+}
+
+.gallery-nav.prev { left: 25px; }
+.gallery-nav.next { right: 25px; }
+
+/* ================= MOBILE RESPONSIVE FIXES (SMALL SCREENS) ================= */
+@media (max-width: 576px) {
+  .internship-switcher {
+    flex-wrap: nowrap;
+    gap: 12px;
+  }
+
+  .internship-switcher .nav-link {
+    padding: 10px 18px;
+    font-size: 0.88rem;
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  .countdown-box {
+    padding: 12px 4px;
+    border-radius: 12px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .countdown-num {
+    font-size: 1.25rem;
+    white-space: nowrap;
+  }
+
+  .countdown-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.2px;
+    white-space: nowrap;
+  }
+
+  .skills-heading {
+    font-size: 1.05rem;
+    line-height: 1.4;
+  }
+
+  .skill-badge {
+    font-size: 0.76rem;
+    padding: 6px 10px;
+    margin: 3px 2px;
+  }
+
+  #modalPhotoImg {
+    max-height: 62vh;
+  }
+}
