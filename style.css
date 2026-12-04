@@ -93,6 +93,12 @@ main {
   transition: all 0.3s ease;
 }
 
+@media (min-width: 992px) {
+  .border-start-lg {
+    border-left: 1px solid var(--border-color) !important;
+  }
+}
+
 /* Subtle Multi-Color Top/Bottom Brand Bar */
 .brand-color-bar {
   height: 4px;
